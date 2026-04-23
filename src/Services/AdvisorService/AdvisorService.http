@@ -1,0 +1,6 @@
+@AdvisorService_HostAddress = http://localhost:5122
+
+GET {{AdvisorService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

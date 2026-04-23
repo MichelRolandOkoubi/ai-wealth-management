@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ApiGateway.Ocelot/ApiGateway.Ocelot.csproj" />
+  </Folder>
+  <Folder Name="/src/BFF/">
+    <Project Path="src/BFF/BFF.Web/BFF.Web.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/">
+    <Project Path="src/Services/AdvisorService/AdvisorService.csproj" />
+    <Project Path="src/Services/DocumentService/DocumentService.csproj" />
+    <Project Path="src/Services/PricingService/PricingService.csproj" />
+  </Folder>
+</Solution>
